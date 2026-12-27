@@ -1,0 +1,31 @@
+{
+  "workId": "11_midnight_bbq",
+  "title": "深夜烧烤摊：烟火一哥",
+  "subtitle": "25夜炭火微操与深夜酒桌众生相",
+  "palette": {
+    "skyTop": "#0B0914",
+    "skyMid": "#171126",
+    "skyHorizon": "#2B1829",
+    "surfaceDark": "#1B1424",
+    "surfaceCard": "#261C33",
+    "surfaceElevated": "#322442",
+    "emberHot": "#FF5A1F",
+    "emberGlow": "#FF8C2B",
+    "goldAccent": "#FFD166",
+    "neonPink": "#FF3B6B",
+    "neonMint": "#38E8C6",
+    "textPrimary": "#FFF6E8",
+    "textSecondary": "#D8C7B2",
+    "textMuted": "#9C8AA6",
+    "danger": "#FF4D5A",
+    "success": "#3DDC97"
+  },
+  "tiers": [
+    { "level": 1, "name": "城中村手推炭火车", "artKey": "tier-1-cart", "threshold": 0 },
+    { "level": 2, "name": "街角霓虹大排档", "artKey": "tier-2-stall", "threshold": 2400 },
+    { "level": 3, "name": "烟火网红炭烤屋", "artKey": "tier-3-shop", "threshold": 8200 },
+    { "level": 4, "name": "不夜城双层烧烤城", "artKey": "tier-4-hall", "threshold": 20000 },
+    { "level": 5, "name": "深夜灵魂烧烤总店", "artKey": "tier-5-flagship", "threshold": 42000 }
+  ],
+  "artSlotDir": "res/art/"
+}

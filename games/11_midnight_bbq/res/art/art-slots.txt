@@ -1,0 +1,2 @@
+Midnight BBQ hot-swap art slot directory.
+Drop PNG/WEBP assets matching flow-asset-manifest.json and register in gameplay/play/art-loader.js INSTALLED_ART.

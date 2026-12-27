@@ -1,0 +1,71 @@
+{
+  "id": "scrap-station-04",
+  "title": "废品站老板：收荒起大楼",
+  "orientation": "portrait",
+  "palette": {
+    "bgDeep": "#141C28",
+    "bgSlate": "#1E2A3B",
+    "cardBg": "#243247",
+    "cardBorder": "#3B5170",
+    "copper": "#E88A3E",
+    "copperBright": "#F7B35E",
+    "gold": "#FFD15C",
+    "goldDeep": "#C88B22",
+    "jade": "#34C7A2",
+    "jadeDeep": "#1F8A70",
+    "kraft": "#C99658",
+    "upRed": "#FF6B4A",
+    "downGreen": "#38D39F",
+    "textPrimary": "#F7F3EA",
+    "textMuted": "#A9B8CC",
+    "danger": "#E85D5D"
+  },
+  "artStyle": "接地气国风市井插画风，暖调轻工业紫铜金属与复古纸箱质感，高饱和主视觉搭配深蓝灰工业底色，5阶站台演进与角色情绪头像徽章",
+  "tiers": [
+    {
+      "level": 1,
+      "name": "巷口脚踏三轮收荒摊",
+      "shortName": "三轮收荒摊",
+      "threshold": 0,
+      "capacity": 28,
+      "bonusText": "蓝布棚三轮起家，灵活收荒"
+    },
+    {
+      "level": 2,
+      "name": "街坊铁皮废品收购站",
+      "shortName": "铁皮收购站",
+      "threshold": 4500,
+      "capacity": 55,
+      "bonusText": "库容55件，卖价+6%，防骗+8%"
+    },
+    {
+      "level": 3,
+      "name": "城区废金属拆解大院",
+      "shortName": "金属拆解大院",
+      "threshold": 13500,
+      "capacity": 90,
+      "bonusText": "拆机剥线加持，卖价+12%，防骗+16%"
+    },
+    {
+      "level": 4,
+      "name": "兴旺再生资源分拣中心",
+      "shortName": "再生分拣中心",
+      "threshold": 30000,
+      "capacity": 135,
+      "bonusText": "龙门行车厂房，卖价+18%，老物件高爆"
+    },
+    {
+      "level": 5,
+      "name": "宏图循环产业大厦",
+      "shortName": "循环产业大厦",
+      "threshold": 60000,
+      "capacity": 200,
+      "bonusText": "收荒起大楼巅峰，全品类溢价+26%"
+    }
+  ],
+  "artSlots": {
+    "baseDir": "res/art/",
+    "fallbackMode": "procedural-canvas",
+    "installed": {}
+  }
+}

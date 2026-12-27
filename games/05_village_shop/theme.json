@@ -1,0 +1,35 @@
+{
+  "id": "village-shop-90s",
+  "title": "村口小卖部：怀旧老板梦",
+  "style": "90年代阳光暖调怀旧国潮手绘风",
+  "palette": {
+    "skyTop": "#F8D594",
+    "skyMid": "#FDEAC1",
+    "skyBot": "#F4B872",
+    "retroGreen": "#1E4D3B",
+    "retroGreenDark": "#133327",
+    "retroGreenLight": "#2E6F56",
+    "brickRed": "#B84A39",
+    "festiveRed": "#D93829",
+    "sodaOrange": "#FF7A2F",
+    "warmCream": "#FFF8E7",
+    "paperCard": "#FFFDF5",
+    "cardBorder": "#D8B98A",
+    "woodDark": "#5A331E",
+    "woodMid": "#8A5230",
+    "goldBright": "#FFD447",
+    "goldDeep": "#D48806",
+    "priceUp": "#E03A2B",
+    "priceDown": "#1E9E63",
+    "inkDark": "#2D1C12",
+    "inkMuted": "#7A5B47"
+  },
+  "tiers": [
+    { "level": 1, "name": "村口铁皮小亭", "minRevenue": 0, "capacity": 24, "accent": "#3C7BA6" },
+    { "level": 2, "name": "青砖怀旧小卖部", "minRevenue": 1800, "capacity": 40, "accent": "#B84A39" },
+    { "level": 3, "name": "村口便民副食店", "minRevenue": 5800, "capacity": 58, "accent": "#2E6F56" },
+    { "level": 4, "name": "乡镇百货供销社", "minRevenue": 14000, "capacity": 80, "accent": "#1E4D3B" },
+    { "level": 5, "name": "县城连锁大超市", "minRevenue": 30000, "capacity": 110, "accent": "#D48806" }
+  ],
+  "artSlotBase": "res/art/"
+}

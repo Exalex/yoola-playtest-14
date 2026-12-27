@@ -1,0 +1,86 @@
+{
+  "workId": "09_corner_restaurant",
+  "title": "街角大饭馆：满汉老板梦",
+  "palette": {
+    "bgDeep": "#1A0D0A",
+    "bgWarm": "#2E1510",
+    "bgCard": "#381B14",
+    "lanternRed": "#D9381E",
+    "vermilion": "#FF5733",
+    "flameGold": "#FFB82E",
+    "flameBright": "#FFE382",
+    "creamCard": "#FFF5E4",
+    "creamBorder": "#E5C68D",
+    "marketGreen": "#2EB872",
+    "wokMetal": "#2B2E36",
+    "wokHighlight": "#596070",
+    "inkDark": "#2A150E",
+    "repBlue": "#4DA6FF",
+    "energyCyan": "#38D9A9"
+  },
+  "artStyle": "国潮烟火手绘风：暖红灯笼与深漆木底色衬托猛火大铁锅油光金黄菜色，高对比暖金粒子，厚涂质感与清晰剪影",
+  "tiers": [
+    {
+      "tier": 1,
+      "name": "巷口四张塑料桌",
+      "unlockRevenue": 0,
+      "title": "巷口小掌柜",
+      "artKey": "tier_1_stall",
+      "accent": "#E85D3F"
+    },
+    {
+      "tier": 2,
+      "name": "街角红砖炒菜馆",
+      "unlockRevenue": 2400,
+      "title": "红火炒菜王",
+      "artKey": "tier_2_diner",
+      "accent": "#F08C2E"
+    },
+    {
+      "tier": 3,
+      "name": "临街两层大排档",
+      "unlockRevenue": 8500,
+      "title": "烟火排档王",
+      "artKey": "tier_3_pavilion",
+      "accent": "#F5B82E"
+    },
+    {
+      "tier": 4,
+      "name": "金匾满汉大酒楼",
+      "unlockRevenue": 20000,
+      "title": "满汉大掌柜",
+      "artKey": "tier_4_palace",
+      "accent": "#FFD95A"
+    },
+    {
+      "tier": 5,
+      "name": "传世御膳中华老字号",
+      "unlockRevenue": 40000,
+      "title": "满汉食神",
+      "artKey": "tier_5_landmark",
+      "accent": "#FFF0A0"
+    }
+  ],
+  "artSlotBase": "res/art/",
+  "artSlots": [
+    "tier_1_stall",
+    "tier_2_diner",
+    "tier_3_pavilion",
+    "tier_4_palace",
+    "tier_5_landmark",
+    "dish_chicken",
+    "dish_shrimp",
+    "dish_pork",
+    "dish_banquet",
+    "chef_master",
+    "char_boss",
+    "char_chef_qiang",
+    "char_editor_zhou",
+    "char_agent_qian",
+    "char_inspector",
+    "char_fish_wife",
+    "char_uncle_zhang",
+    "char_aunt_li",
+    "char_blogger"
+  ]
+}

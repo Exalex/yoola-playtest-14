@@ -1,0 +1,27 @@
+{
+  "workId": "14_county_wedding",
+  "title": "县城婚庆大总管：百宴红娘",
+  "artDirection": "国潮喜宴民俗厚涂插画风：宫墙朱红与鎏金囍字金为主色，宣纸喜帖白与乌木深红衬底，凤冠牡丹粉与翡翠良心青点缀，热气腾腾的县城流水席烟火气与十里红妆礼仪美学。",
+  "palette": {
+    "bgDark": "#21090D",
+    "bgMid": "#3B0D14",
+    "crimson": "#B21B26",
+    "crimsonBright": "#D92B38",
+    "gold": "#F4C65D",
+    "goldBright": "#FFE38E",
+    "parchment": "#FFF6E8",
+    "parchmentDeep": "#F6E5CA",
+    "ink": "#2D1214",
+    "inkSoft": "#6B4244",
+    "jade": "#289A72",
+    "peony": "#E85C7A",
+    "amber": "#E68A2E"
+  },
+  "tiers": [
+    { "tier": 1, "key": "tier-1-stall", "name": "红绸三轮礼单摊", "threshold": 0 },
+    { "tier": 2, "key": "tier-2-shop", "name": "金穗喜庆门市部", "threshold": 3500 },
+    { "tier": 3, "key": "tier-3-pavilion", "name": "乡村美学流水席大棚", "threshold": 14000 },
+    { "tier": 4, "key": "tier-4-hall", "name": "凤凰于飞金匾大礼堂", "threshold": 36000 },
+    { "tier": 5, "key": "tier-5-palace", "name": "十里红妆县城婚庆总殿", "threshold": 75000 }
+  ]
+}

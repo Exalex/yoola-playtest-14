@@ -1,0 +1,25 @@
+{
+  "workId": "12_street_barber",
+  "version": 1,
+  "note": "外部精绘素材热替换插槽清单：放入对应 PNG 并在 gameplay/play/art-loader.js 登记即可覆盖程序化绘制。",
+  "slots": [
+    "tier-1-tree-stall",
+    "tier-2-alley-barber",
+    "tier-3-oldstreet-studio",
+    "tier-4-guochao-pomade",
+    "tier-5-chief-salon",
+    "prop-clipper",
+    "prop-golden-scissors",
+    "prop-barber-pole",
+    "prop-hot-towel",
+    "prop-vip-card",
+    "avatar-grandpa",
+    "avatar-ajie",
+    "avatar-kevin",
+    "avatar-xiaohu",
+    "avatar-auntie",
+    "avatar-blogger",
+    "avatar-delivery",
+    "avatar-office"
+  ]
+}

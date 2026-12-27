@@ -1,0 +1,86 @@
+{
+  "workId": "12_street_barber",
+  "title": "街头理发店：从推子到总监",
+  "subtitle": "25天街头手艺逆袭记",
+  "orientation": "portrait",
+  "palette": {
+    "bgDeep": "#1A120E",
+    "bgWarm": "#2A1D17",
+    "paper": "#FBF4E4",
+    "paperWarm": "#F3E5CA",
+    "ink": "#2B1B14",
+    "inkMuted": "#6E5446",
+    "barberRed": "#D63A2F",
+    "barberBlue": "#2264B8",
+    "barberWhite": "#FFFDF8",
+    "gold": "#F0B43A",
+    "goldBright": "#FFD972",
+    "emerald": "#26A46E",
+    "danger": "#E04338",
+    "woodDark": "#4A2E1E",
+    "woodLight": "#8A5A3B",
+    "tileCream": "#EFE8D8"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "id": "tier-1-tree-stall",
+      "name": "老槐树路边理发摊",
+      "shortName": "老槐树摊",
+      "basePrice": 15,
+      "upgradeCost": 0,
+      "minRep": 0,
+      "dailyCustomers": 2,
+      "artSlot": "tier-1-tree-stall",
+      "desc": "一把电推子、一面挂树镜、两张折叠凳，15元纯剪起家"
+    },
+    {
+      "tier": 2,
+      "id": "tier-2-alley-barber",
+      "name": "巷口红白蓝灯箱理发室",
+      "shortName": "巷口灯箱店",
+      "basePrice": 28,
+      "upgradeCost": 420,
+      "minRep": 32,
+      "dailyCustomers": 3,
+      "artSlot": "tier-2-alley-barber",
+      "desc": "装上旋转三色灯柱与热毛巾蒸箱，刮脸修鬓老街坊认准你"
+    },
+    {
+      "tier": 3,
+      "id": "tier-3-oldstreet-studio",
+      "name": "老街精剪造型屋",
+      "shortName": "精剪造型屋",
+      "basePrice": 48,
+      "upgradeCost": 1180,
+      "minRep": 48,
+      "dailyCustomers": 3,
+      "artSlot": "tier-3-oldstreet-studio",
+      "desc": "复古花砖配独立冲水床，明码标价不推卡，门口天天排长队"
+    },
+    {
+      "tier": 4,
+      "id": "tier-4-guochao-pomade",
+      "name": "国潮男士油头馆",
+      "shortName": "国潮油头馆",
+      "basePrice": 88,
+      "upgradeCost": 2800,
+      "minRep": 64,
+      "dailyCustomers": 4,
+      "artSlot": "tier-4-guochao-pomade",
+      "desc": "胡桃木拱镜与黄铜液压椅，渐层推白配咖啡吧，同城潮人打卡地"
+    },
+    {
+      "tier": 5,
+      "id": "tier-5-chief-salon",
+      "name": "城市首席美学总监沙龙",
+      "shortName": "首席总监沙龙",
+      "basePrice": 158,
+      "upgradeCost": 5600,
+      "minRep": 78,
+      "dailyCustomers": 4,
+      "artSlot": "tier-5-chief-salon",
+      "desc": "全景玻璃旗舰沙龙与金剪刀奖杯墙，从路边摊逆袭全城首席总监"
+    }
+  ]
+}

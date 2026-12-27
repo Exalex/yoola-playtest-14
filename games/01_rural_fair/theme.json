@@ -1,0 +1,31 @@
+{
+  "workId": "01_rural_fair",
+  "title": "农村大集：百摊首富路",
+  "artStyle": "腊月烟火国潮民俗插画风（高饱和朱砂红 + 暖阳腊月金 + 夯土木纹 + 晨雾蒸汽粒子）",
+  "palette": {
+    "crimsonPrimary": "#C82829",
+    "crimsonDeep": "#6F1114",
+    "nightInkRed": "#23090A",
+    "goldPrimary": "#F4B942",
+    "goldBright": "#FFE38A",
+    "creamPaper": "#FAF3E3",
+    "creamWarm": "#F2E2C4",
+    "woodBrown": "#4A2511",
+    "woodLight": "#7C4523",
+    "pineGreen": "#2E7D52",
+    "jadeMint": "#43B577",
+    "textDark": "#33160A",
+    "textMuted": "#7A5238",
+    "dangerRed": "#D93829",
+    "iceBlue": "#3A7CA5"
+  },
+  "tiers": [
+    { "level": 1, "name": "破木板三轮车", "artKey": "tier-1-tricycle", "unlockTurnover": 0, "capacity": 26, "priceBonus": 0 },
+    { "level": 2, "name": "蓝篷布小农卡", "artKey": "tier-2-pickup", "unlockTurnover": 2800, "capacity": 44, "priceBonus": 0.12 },
+    { "level": 3, "name": "红绸双排喜车", "artKey": "tier-3-truck", "unlockTurnover": 11000, "capacity": 70, "priceBonus": 0.24 },
+    { "level": 4, "name": "金匾百摊年货行", "artKey": "tier-4-hall", "unlockTurnover": 28000, "capacity": 110, "priceBonus": 0.38 },
+    { "level": 5, "name": "县城年货总仓城", "artKey": "tier-5-hub", "unlockTurnover": 58000, "capacity": 160, "priceBonus": 0.55 }
+  ],
+  "artSlotsDir": "res/art/",
+  "fallbackMode": "procedural-canvas2d"
+}

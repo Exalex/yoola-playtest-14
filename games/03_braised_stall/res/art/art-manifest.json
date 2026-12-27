@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "basePath": "res/art/",
+  "description": "外部精美素材一键替换清单。将对应 PNG 或 WebP 放入 res/art/ 并将 available 设为文件名即可自动覆盖程序化绘制。",
+  "available": {}
+}

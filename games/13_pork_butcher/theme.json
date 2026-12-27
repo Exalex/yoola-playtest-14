@@ -1,0 +1,32 @@
+{
+  "workId": "13_pork_butcher",
+  "title": "菜场猪肉档：一刀准传奇",
+  "subtitle": "凌晨抢鲜 · 划屏神刀 · 腊月灌肠",
+  "palette": {
+    "bgDeep": "#221410",
+    "bgWarm": "#361F18",
+    "lampRed": "#D63228",
+    "lampGlow": "#FF6B4A",
+    "woodDark": "#4A2C1D",
+    "woodLight": "#D9A86C",
+    "porkLean": "#D84D52",
+    "porkMarbled": "#F39694",
+    "porkFat": "#FFF3E4",
+    "brassGold": "#F3BC3E",
+    "goldBright": "#FFE28A",
+    "tileIvory": "#F6F0E4",
+    "jadeFresh": "#2D9B74",
+    "coldBlue": "#4AA8D8",
+    "dangerCrimson": "#C82D2D",
+    "inkDark": "#2A1812",
+    "inkMuted": "#8A6D5E"
+  },
+  "shopTiers": [
+    { "tier": 1, "name": "菜场角木砧肉摊", "artKey": "tier-1-corner-stall" },
+    { "tier": 2, "name": "红灯白砖老肉档", "artKey": "tier-2-tile-booth" },
+    { "tier": 3, "name": "冷鲜精分割肉铺", "artKey": "tier-3-cold-shop" },
+    { "tier": 4, "name": "土黑猪品牌专卖店", "artKey": "tier-4-blackpork-store" },
+    { "tier": 5, "name": "城南鲜肉金字旗舰馆", "artKey": "tier-5-flagship-hall" }
+  ],
+  "artBasePath": "res/art/"
+}

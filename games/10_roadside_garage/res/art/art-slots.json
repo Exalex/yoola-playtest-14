@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "note": "外部精绘PNG或WEBP素材可按同名键放入本目录并在industry-data.js的ART_SLOTS中填入文件名即可一键生效，留空则自动使用本地Canvas精绘渲染",
+  "slots": {
+    "shop-tier-1": "",
+    "shop-tier-2": "",
+    "shop-tier-3": "",
+    "shop-tier-4": "",
+    "shop-tier-5": "",
+    "car-ebike-dirty": "",
+    "car-ebike-clean": "",
+    "car-suv-dirty": "",
+    "car-suv-clean": "",
+    "car-supercar-dirty": "",
+    "car-supercar-clean": "",
+    "tool-watergun": "",
+    "tool-wrench": "",
+    "avatar-boss-zhou": "",
+    "avatar-rival-wang": "",
+    "avatar-elder-chen": "",
+    "avatar-customer-f": "",
+    "avatar-driver-m": ""
+  }
+}

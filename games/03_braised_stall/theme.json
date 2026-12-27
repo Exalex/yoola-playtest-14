@@ -1,0 +1,61 @@
+{
+  "id": "braised-stall-amber-v2",
+  "name": "老卤烟火暖金",
+  "orientation": "portrait",
+  "palette": {
+    "bgTop": "#24110B",
+    "bgMid": "#3D1C11",
+    "bgBottom": "#1A0D08",
+    "brothDeep": "#7A270D",
+    "brothMid": "#BA4A16",
+    "brothGlow": "#F09B2E",
+    "goldBright": "#FFD25A",
+    "goldMid": "#E59D2E",
+    "crimson": "#CC3520",
+    "crimsonLight": "#EE5A3A",
+    "parchment": "#FFF4DE",
+    "parchmentWarm": "#F3DFB8",
+    "inkDark": "#331A0F",
+    "inkMuted": "#7A523B",
+    "profitGreen": "#279B5E",
+    "surgeRed": "#E0442B",
+    "spiceTeal": "#258F86",
+    "staminaBlue": "#3F92D2",
+    "cardBg": "#2D170E",
+    "cardBorder": "#7B4423"
+  },
+  "artSlots": {
+    "basePath": "res/art/",
+    "fallbackToCanvas": true,
+    "slots": [
+      "stall-tier-1",
+      "stall-tier-2",
+      "stall-tier-3",
+      "stall-tier-4",
+      "stall-tier-5",
+      "pot-master",
+      "dish-duck-neck",
+      "dish-lotus-root",
+      "dish-chicken-feet",
+      "dish-pork-trotter",
+      "dish-beef-tripe",
+      "dish-braised-beef",
+      "char-self",
+      "char-herbalist",
+      "char-chain_mgr",
+      "char-auntie",
+      "char-driver",
+      "char-inspector",
+      "char-vip",
+      "char-blogger",
+      "char-butcher"
+    ]
+  },
+  "tiers": [
+    { "tier": 1, "name": "三轮卤味小推车", "plaque": "老街卤摊", "threshold": 0 },
+    { "tier": 2, "name": "红灯笼夜市大排档", "plaque": "秘制老卤摊", "threshold": 3200 },
+    { "tier": 3, "name": "复古红砖老字号铺", "plaque": "传世老卤坊", "threshold": 11000 },
+    { "tier": 4, "name": "非遗卤味连锁总店", "plaque": "百味老卤堂", "threshold": 28000 },
+    { "tier": 5, "name": "百年老汤非遗世家", "plaque": "天下第一卤", "threshold": 62000 }
+  ]
+}

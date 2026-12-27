@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#140b08">
+<title>试玩中 · 市井创业宇宙</title>
+<style>
+  :root {
+    --bg: #140b08;
+    --panel: rgba(34, 19, 13, 0.9);
+    --border: rgba(251, 191, 36, 0.28);
+    --gold: #fde68a;
+    --text: #fff7ed;
+    --muted: #cbb199;
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  }
+
+  /* ===== Mobile-first: full-bleed immersive iframe ===== */
+  .desktop-bar {
+    display: none;
+  }
+
+  .stage {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: #000;
+  }
+
+  .phone-frame {
+    width: 100%;
+    height: 100%;
+  }
+
+  .game-iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    background: #140b08;
+  }
+
+  /* Tiny translucent return pill for mobile, clear of safe area & top-right capsule */
+  .mobile-back {
+    position: fixed;
+    top: max(8px, env(safe-area-inset-top));
+    left: 8px;
+    z-index: 9999;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    height: 28px;
+    padding: 0 10px;
+    border-radius: 999px;
+    background: rgba(18, 10, 7, 0.56);
+    border: 1px solid rgba(255, 224, 178, 0.28);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    color: #fff7ed;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: 0.01em;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.32);
+    transition: background 0.16s ease, opacity 0.16s ease;
+  }
+
+  .mobile-back:active {
+    background: rgba(18, 10, 7, 0.84);
+  }
+
+  /* ===== Desktop (>= 680px): Studio bezel + quick switcher ===== */
+  @media (min-width: 680px) {
+    body {
+      display: flex;
+      flex-direction: column;
+      background-image:
+        radial-gradient(ellipse 75% 420px at 50% -40px, rgba(234, 88, 12, 0.24), transparent 72%),
+        radial-gradient(circle at 18% 80%, rgba(220, 38, 38, 0.14), transparent 45%),
+        linear-gradient(180deg, #1b0f0a 0%, #110907 100%);
+    }
+
+    .mobile-back {
+      display: none;
+    }
+
+    .desktop-bar {
+      flex: 0 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      height: 54px;
+      padding: 0 18px;
+      background: var(--panel);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(10px);
+      z-index: 20;
+    }
+
+    .bar-left, .bar-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .bar-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 34px;
+      padding: 0 13px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 209, 140, 0.26);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      font-family: inherit;
+      white-space: nowrap;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .bar-btn:hover {
+      background: rgba(251, 191, 36, 0.16);
+      border-color: rgba(251, 191, 36, 0.5);
+    }
+
+    .bar-btn.primary {
+      background: linear-gradient(135deg, #f59e0b 0%, #dc2626 100%);
+      border-color: rgba(254, 240, 138, 0.5);
+      color: #fff;
+    }
+
+    .switcher-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .switcher-label {
+      font-size: 12px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .game-select {
+      height: 34px;
+      max-width: 320px;
+      padding: 0 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      background: #24140d;
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      outline: none;
+    }
+
+    .stage {
+      position: relative;
+      inset: auto;
+      flex: 1 1 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 16px 18px;
+      background: transparent;
+      overflow: hidden;
+    }
+
+    .phone-frame {
+      position: relative;
+      /* Maintain 390:844 phone portrait aspect ratio, smoothly fit desktop viewport */
+      height: min(844px, calc(100vh - 86px));
+      width: calc(min(844px, calc(100vh - 86px)) * 390 / 844);
+      max-width: calc(100vw - 32px);
+      border-radius: 34px;
+      padding: 10px;
+      background: linear-gradient(155deg, #3c261c 0%, #1c110c 55%, #2d1b13 100%);
+      border: 1.5px solid rgba(251, 191, 36, 0.36);
+      box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.68),
+        0 0 0 1px rgba(255, 255, 255, 0.06) inset;
+    }
+
+    .phone-screen {
+      width: 100%;
+      height: 100%;
+      border-radius: 25px;
+      overflow: hidden;
+      background: #000;
+    }
+  }
+
+  @media (max-width: 679px) {
+    .phone-screen {
+      width: 100%;
+      height: 100%;
+    }
+  }
+</style>
+</head>
+<body>
+  <header class="desktop-bar">
+    <div class="bar-left">
+      <a class="bar-btn" href="./">← 大厅</a>
+      <div class="switcher-wrap">
+        <span class="switcher-label">切换试玩</span>
+        <select class="game-select" id="game-select" aria-label="快捷切换游戏"></select>
+      </div>
+    </div>
+    <div class="bar-right">
+      <button class="bar-btn" id="btn-reload" type="button" title="重新加载当前游戏">↻ 刷新</button>
+      <a class="bar-btn primary" id="btn-fullscreen" href="#" target="_blank" rel="noopener">↗ 直接全屏打开</a>
+    </div>
+  </header>
+
+  <a class="mobile-back" href="./" aria-label="返回试玩大厅">← 大厅</a>
+
+  <main class="stage">
+    <div class="phone-frame">
+      <div class="phone-screen">
+        <iframe
+          id="game-iframe"
+          class="game-iframe"
+          title="快手小游戏试玩窗口"
+          allow="autoplay; fullscreen"
+        ></iframe>
+      </div>
+    </div>
+  </main>
+
+  <script src="games-manifest.js?v=1"></script>
+  <script>
+    (function () {
+      var games = window.YOOLA_GAMES || [];
+      var params = new URLSearchParams(window.location.search);
+      var reqSlug = params.get('g') || '';
+      var current = games.find(function (item) { return item.slug === reqSlug; }) || games[0];
+
+      var iframe = document.getElementById('game-iframe');
+      var select = document.getElementById('game-select');
+      var btnFullscreen = document.getElementById('btn-fullscreen');
+      var btnReload = document.getElementById('btn-reload');
+
+      function populateSelect() {
+        var featured = games.filter(function (g) { return g.featured; });
+        var matrix = games.filter(function (g) { return !g.featured; });
+
+        var grp1 = document.createElement('optgroup');
+        grp1.label = '🔥 主号首发王牌（5款）';
+        featured.forEach(function (g, i) {
+          var opt = document.createElement('option');
+          opt.value = g.slug;
+          opt.textContent = '★ ' + (i + 1) + '. ' + g.title;
+          grp1.appendChild(opt);
+        });
+
+        var grp2 = document.createElement('optgroup');
+        grp2.label = '🏮 市井创业全矩阵（9款）';
+        matrix.forEach(function (g) {
+          var opt = document.createElement('option');
+          opt.value = g.slug;
+          opt.textContent = String(g.rank).padStart(2, '0') + '. ' + g.title;
+          grp2.appendChild(opt);
+        });
+
+        select.appendChild(grp1);
+        select.appendChild(grp2);
+      }
+
+      function loadGame(game, pushUrl) {
+        if (!game) return;
+        current = game;
+        var directPath = 'games/' + encodeURIComponent(game.slug) + '/';
+        var iframePath = directPath + 'index.html?src=yoolaPlatform';
+        document.title = game.title + ' · 试玩大厅';
+        iframe.src = iframePath;
+        btnFullscreen.href = directPath;
+        select.value = game.slug;
+
+        if (pushUrl) {
+          var nextUrl = 'play.html?g=' + encodeURIComponent(game.slug);
+          window.history.replaceState(null, '', nextUrl);
+        }
+      }
+
+      populateSelect();
+      loadGame(current, !reqSlug || reqSlug !== current.slug);
+
+      select.addEventListener('change', function () {
+        var next = games.find(function (item) { return item.slug === select.value; });
+        loadGame(next, true);
+      });
+
+      btnReload.addEventListener('click', function () {
+        loadGame(current, false);
+      });
+    })();
+  </script>
+</body>
+</html>

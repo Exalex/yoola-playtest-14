@@ -1,0 +1,62 @@
+{
+  "id": "breakfast-shop-07",
+  "title": "烟火早餐铺：五点当老板",
+  "artStyle": "暖调国潮市井手绘厚涂质感：酥脆金黄油条、腾腾白雾竹编大蒸笼、热气乳白现磨豆浆、金边双煎蛋、市井晨光、5阶店面建筑演进与角色情绪头像",
+  "palette": {
+    "dawnSkyTop": "#1E2749",
+    "dawnSkyMid": "#5B3F6B",
+    "sunriseGlow": "#E58342",
+    "morningGold": "#F6C265",
+    "stallVermilion": "#C83E2B",
+    "crispyGold": "#E89B2D",
+    "soymilkCream": "#FFF5E1",
+    "espressoWood": "#3B2314",
+    "castIronDark": "#24160E",
+    "scallionGreen": "#2ECC71",
+    "coinHighlight": "#FFD95A",
+    "dangerRed": "#E74C3C",
+    "jadeTeal": "#2B9E8F"
+  },
+  "shopTiers": [
+    {
+      "tier": 1,
+      "name": "街角手推油条车",
+      "shortName": "1阶·推车",
+      "unlockRevenue": 0,
+      "artKey": "shop-tier-1"
+    },
+    {
+      "tier": 2,
+      "name": "巷口红棚早餐摊",
+      "shortName": "2阶·红棚",
+      "unlockRevenue": 320,
+      "artKey": "shop-tier-2"
+    },
+    {
+      "tier": 3,
+      "name": "烟火旺铺临街店",
+      "shortName": "3阶·旺铺",
+      "unlockRevenue": 1100,
+      "artKey": "shop-tier-3"
+    },
+    {
+      "tier": 4,
+      "name": "晨光老字号旗舰铺",
+      "shortName": "4阶·旗舰",
+      "unlockRevenue": 2600,
+      "artKey": "shop-tier-4"
+    },
+    {
+      "tier": 5,
+      "name": "全城烟火连锁总部",
+      "shortName": "5阶·总部",
+      "unlockRevenue": 5200,
+      "artKey": "shop-tier-5"
+    }
+  ],
+  "artSlots": {
+    "basePath": "res/art/",
+    "fallbackMode": "procedural-canvas",
+    "active": {}
+  }
+}

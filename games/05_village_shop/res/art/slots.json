@@ -1,0 +1,24 @@
+{
+  "baseDir": "res/art/",
+  "enabled": false,
+  "formats": ["png", "webp"],
+  "slots": {
+    "shop-tier-1": false,
+    "shop-tier-2": false,
+    "shop-tier-3": false,
+    "shop-tier-4": false,
+    "shop-tier-5": false,
+    "item-latiao": false,
+    "item-soda": false,
+    "item-noodle": false,
+    "item-cracker": false,
+    "item-candy": false,
+    "item-console": false,
+    "avatar-stone": false,
+    "avatar-grandpa": false,
+    "avatar-grandma": false,
+    "avatar-scammer": false,
+    "avatar-rival": false,
+    "avatar-wholesaler": false
+  }
+}

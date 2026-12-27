@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "basePath": "res/art/",
+  "description": "Drop PNG or WebP images into res/art/ and register their filename in active map for automatic seamless replacement of procedural Canvas sprites.",
+  "supportedKeys": [
+    "shop-tier-1",
+    "shop-tier-2",
+    "shop-tier-3",
+    "shop-tier-4",
+    "shop-tier-5",
+    "dish-youtiao",
+    "dish-baozi",
+    "dish-soymilk",
+    "dish-egg",
+    "char-boss",
+    "char-auntie",
+    "char-grandpa",
+    "char-student",
+    "char-manager",
+    "char-supplier"
+  ],
+  "active": {}
+}

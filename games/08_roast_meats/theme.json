@@ -1,0 +1,101 @@
+{
+  "id": "08_roast_meats",
+  "title": "广式烧卤王：一刀黄金铺",
+  "subtitle": "25天烧腊传奇 · 精准划屏一刀斩料与师徒商战",
+  "palette": {
+    "bgTop": "#240908",
+    "bgMid": "#3D120C",
+    "bgBottom": "#1A0605",
+    "amberGold": "#F5A623",
+    "honeyGlaze": "#DF6416",
+    "roastCrisp": "#B23212",
+    "warmLamp": "#FFE7A6",
+    "warmGlow": "rgba(255, 200, 96, 0.34)",
+    "boardLight": "#DFAA68",
+    "boardMid": "#BD8244",
+    "boardDark": "#8B5427",
+    "boardRim": "#5B3214",
+    "jade": "#1FA87B",
+    "jadeDark": "#126E50",
+    "porcelain": "#FFF7E6",
+    "porcelainBlue": "#2E5B88",
+    "signRed": "#CC2420",
+    "signGold": "#FFD85E",
+    "textLight": "#FFF5DE",
+    "textMuted": "#E2BE96",
+    "inkDark": "#2A120A"
+  },
+  "artSlots": {
+    "baseDir": "res/art/",
+    "enabledKeys": [],
+    "keys": [
+      "shop_tier_1",
+      "shop_tier_2",
+      "shop_tier_3",
+      "shop_tier_4",
+      "shop_tier_5",
+      "meat_charsiu",
+      "meat_roast_pork",
+      "meat_roast_goose",
+      "meat_soy_chicken",
+      "meat_suckling_pig",
+      "knife_cleaver",
+      "gravy_ladle",
+      "portrait_chen_bo",
+      "portrait_biao_ge",
+      "portrait_a_zai",
+      "portrait_a_fa",
+      "portrait_goose_uncle",
+      "portrait_zhou_tycoon",
+      "portrait_critic_lin",
+      "portrait_aunt_mei"
+    ]
+  },
+  "shopTiers": [
+    {
+      "tier": 1,
+      "name": "骑楼小烧腊档",
+      "badge": "一阶 · 骑楼档口",
+      "upgradeCost": 0,
+      "priceMul": 1.0,
+      "signTitle": "老广烧腊档",
+      "desc": "绿白铁皮雨棚配老榆木圆砧，暖黄吊灯街坊斩料起步"
+    },
+    {
+      "tier": 2,
+      "name": "旺角明档金铺",
+      "badge": "二阶 · 旺角明档",
+      "upgradeCost": 850,
+      "priceMul": 1.38,
+      "signTitle": "黄金明档烧腊",
+      "desc": "红砖双层玻璃明档与港风灯带，深井烧鹅油光锃亮"
+    },
+    {
+      "tier": 3,
+      "name": "明炉炭火烧鹅皇",
+      "badge": "三阶 · 明炉鹅皇",
+      "upgradeCost": 2800,
+      "priceMul": 1.9,
+      "signTitle": "一刀烧卤王",
+      "desc": "雕花红木飞檐配砖砌荔枝木明炉，炭火火星跃动"
+    },
+    {
+      "tier": 4,
+      "name": "西关百年老字号",
+      "badge": "四阶 · 西关老号",
+      "upgradeCost": 8500,
+      "priceMul": 2.6,
+      "signTitle": "西关金刀烧腊号",
+      "desc": "青砖镬耳配满洲彩玻琉璃窗，铜雕金匾门外排长龙"
+    },
+    {
+      "tier": 5,
+      "name": "翡翠粤菜大酒楼",
+      "badge": "五阶 · 翡翠酒楼",
+      "upgradeCost": 22000,
+      "priceMul": 3.6,
+      "signTitle": "黄金烧卤大酒楼",
+      "desc": "朱红漆金柱配翡翠雕花玉屏与琉璃宫灯，羊城顶流金字招牌"
+    }
+  ]
+}
