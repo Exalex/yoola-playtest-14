@@ -26,7 +26,7 @@
   function vibrateShort(type) {
     if (_isKwai) {
       ks.vibrateShort({ type: type || 'medium' });
-    } else if (navigator.vibrate) {
+    } else if (navigator.vibrate && (!navigator.userActivation || navigator.userActivation.hasBeenActive)) {
       navigator.vibrate(15);
     }
   }
@@ -34,7 +34,7 @@
   function vibrateLong() {
     if (_isKwai) {
       ks.vibrateLong({});
-    } else if (navigator.vibrate) {
+    } else if (navigator.vibrate && (!navigator.userActivation || navigator.userActivation.hasBeenActive)) {
       navigator.vibrate(400);
     }
   }
